@@ -17,11 +17,6 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 
-body {
-  line-height: var(--line-height-base);
-  -webkit-font-smoothing: antialiased;
-}
-
 /* 4. Media elements behave predictably */
 img,
 picture,
@@ -114,6 +109,8 @@ h6 {
 body {
   font-family: var(--font-family);
   background-color: var(--color-gray-900);
+  line-height: var(--line-height-base);
+  -webkit-font-smoothing: antialiased;
 }
 
 a:focus-visible {
@@ -191,8 +188,15 @@ a:focus-visible {
     color var(--transition-base);
 }
 
+
 .social-profile__button:hover,
 .social-profile__button:focus {
   background-color: var(--button-bg-hover);
   color: var(--button-text-hover);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .social-profile__button {
+    transition: none;
+  }
 }
