@@ -1,0 +1,198 @@
+/* Small CSS Reset */
+
+/* 1. Use a more intuitive box model */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* 2. Remove default margin */
+* {
+  margin: 0;
+}
+
+/* 3. Improve text rendering and base typography */
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  line-height: var(--line-height-base);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 4. Media elements behave predictably */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* 5. Inherit fonts for form elements */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+/* 6. Avoid text overflow */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+
+/* =========================
+   Design Tokens
+========================= */
+
+:root {
+  /* Typography */
+  --font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --font-size-sm: 14px;
+  --font-size-md: 16px;
+  --font-size-lg: 24px;
+
+  --font-bold: 700;
+  --font-semi-bold: 600;
+
+  --line-height-base: 1.5;
+  --line-height-tight: 1.4;
+
+  /* Colors */
+  --color-white: #ffffff;
+  --color-black: #000000;
+
+  --color-gray-900: #141414;
+  --color-gray-800: #1f1f1f;
+  --color-gray-700: #333333;
+
+  --color-accent: #c4f82a;
+
+  /* Spacing */
+  --space-xxs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-xxl: 117px;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+
+  /* Layout */
+  --card-max-width: 384px;
+  --avatar-size: 88px;
+
+  /* Components */
+  --button-padding: var(--space-sm);
+  --button-bg: var(--color-gray-700);
+  --button-bg-hover: var(--color-accent);
+  --button-text-hover: var(--color-black);
+
+  /* Motion */
+  --transition-base: 0.5s ease;
+}
+
+/* =========================
+   Base Styles
+========================= */
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--color-gray-900);
+}
+
+a:focus-visible {
+    outline: 2px solid var(--color-white);
+    outline-offset: 3px;
+  }
+
+/* =========================
+   Social Profile
+========================= */
+
+.social-profile {
+  padding: var(--space-xxl) var(--space-lg);
+}
+
+.social-profile__card {
+  background-color: var(--color-gray-800);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  padding: var(--space-lg);
+  align-items: center;
+  text-align: center;
+  font-size: var(--font-size-sm);
+  color: var(--color-white);
+  border-radius: var(--radius-md);
+  max-width: var(--card-max-width);
+  width: 100%;
+  margin: 0 auto;
+}
+
+.social-profile__image {
+  width: var(--avatar-size);
+  height: var(--avatar-size);
+  overflow: hidden;
+  border-radius: 100%;
+}
+
+.social-profile__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.social-profile__name {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-semi-bold);
+  margin-bottom: var(--space-xxs);
+  line-height: var(--line-height-base);
+}
+
+.social-profile__location {
+  display: block;
+  font-weight: var(--font-bold);
+  color: var(--color-accent);
+  line-height: var(--line-height-base);
+}
+
+.social-profile__buttons {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  width: 100%;
+}
+
+.social-profile__button {
+  display: block;
+  padding: var(--button-padding);
+  background-color: var(--button-bg);
+  color: var(--color-white);
+  border-radius: var(--radius-sm);
+  font-weight: var(--font-bold);
+  text-decoration: none;
+  transition: background-color var(--transition-base),
+    color var(--transition-base);
+}
+
+.social-profile__button:hover,
+.social-profile__button:focus {
+  background-color: var(--button-bg-hover);
+  color: var(--button-text-hover);
+}
