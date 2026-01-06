@@ -40,14 +40,13 @@ It is built using semantic HTML and modern CSS practices, including design token
 
 ## Project Structure
 
-├── index.html 
-├── assets 
-│ ├── css 
-│ │ └── style.css 
-│ └── images 
-│ ├── avatar-jessica.jpeg 
-│ └── favicon-32x32.png 
-
+├── index.html
+├── assets
+│ ├── css
+│ │ └── style.css
+│ └── images
+│ ├── avatar-jessica.jpeg
+│ └── favicon-32x32.png
 
 ## What I Learned
 
