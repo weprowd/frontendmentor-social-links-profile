@@ -15,7 +15,7 @@ It is built using semantic HTML and modern CSS practices, including design token
 
 ## Screenshot
 
-![Social Links Profile Preview](./assets/images/avatar-jessica.jpeg)
+![Social Links Profile Preview](./design/screenshot.png)
 
 ## Links
 
@@ -40,3 +40,38 @@ It is built using semantic HTML and modern CSS practices, including design token
 
 ## Project Structure
 
+├── index.html
+├── assets
+│ ├── css
+│ │ └── style.css
+│ └── images
+│ ├── avatar-jessica.jpeg
+│ └── favicon-32x32.png
+
+
+## What I Learned
+
+- How to structure CSS using design tokens for maintainability  
+- Applying a lightweight CSS reset for consistency  
+- Creating accessible `:focus-visible` states  
+- Using Flexbox to vertically stack and center components  
+
+## Continued Development
+
+Potential improvements for future iterations:
+
+- Replace static links with real profile URLs  
+- Add keyboard navigation enhancements  
+- Introduce dark/light theme toggling  
+- Convert to a reusable component (React or Vue)  
+
+## Author
+
+- **Name:** Ronilo Yap Jr  
+- **Website:** http://weprowd.github.io/  
+- **Frontend Mentor:** https://www.frontendmentor.io/profile/weprowd  
+
+## Acknowledgments
+
+- Challenge by [Frontend Mentor](https://www.frontendmentor.io)  
+- Design provided by the Frontend Mentor challenge brief  
