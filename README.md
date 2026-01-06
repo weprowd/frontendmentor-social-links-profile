@@ -20,7 +20,7 @@ It is built using semantic HTML and modern CSS practices, including design token
 ## Links
 
 - **Solution URL:** https://www.frontendmentor.io  
-- **Live Site URL:** http://weprowd.github.io/
+- **Live Site URL:** https://weprowd.github.io/frontendmentor/social-links-profile/
 
 ## Built With
 
